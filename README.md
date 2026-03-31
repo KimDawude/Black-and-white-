@@ -1,2 +1,1 @@
-# Black-and-white-
-black and white bio script
+loadstring(game:HttpGet("https://raw.githubusercontent.com/KimDawude/Black-and-white-/main/Black-and-white-"))()
