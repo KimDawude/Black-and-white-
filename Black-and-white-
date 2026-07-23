@@ -62,7 +62,7 @@ local function CreateGUI()
 	local DevImage = Instance.new("ImageLabel")
 	DevImage.Size = UDim2.new(0, 45, 0, 45)
 	DevImage.Position = UDim2.new(0, 15, 0, 15)
-	DevImage.Image = "rbxassetid://91333748176705"
+	DevImage.Image = "rbxassetid://99721587020698"
 	DevImage.BackgroundTransparency = 1
 	DevImage.Parent = Frame
 
@@ -74,7 +74,7 @@ local function CreateGUI()
 	local Title = Instance.new("TextLabel")
 	Title.Size = UDim2.new(0, 200, 0, 22)
 	Title.Position = UDim2.new(0, 70, 0, 16)
-	Title.Text = "GYUGIRL HUB"
+	Title.Text = "Li_Family HUB"
 	Title.Font = Enum.Font.GothamBold
 	Title.TextColor3 = Color3.fromRGB(255, 255, 255)
 	Title.TextSize = 18
@@ -175,7 +175,7 @@ local function CreateGUI()
 	local NotifText = Instance.new("TextLabel")
 	NotifText.Size = UDim2.new(1, -20, 1, 0)
 	NotifText.Position = UDim2.new(0, 10, 0, 0)
-	NotifText.Text = "This bio script has been executed by gyugirl developer"
+	NotifText.Text = "This bio script has been executed by Li_Family developer"
 	NotifText.Font = Enum.Font.GothamSemibold
 	NotifText.TextColor3 = Color3.fromRGB(240, 240, 255)
 	NotifText.TextSize = 12
